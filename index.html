@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sergio & Ketlen | Nosso Casamento</title>
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      background: #f7f2f4;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .card {
+      max-width: 520px;
+      margin: auto;
+      background: #ffffff;
+      padding: 40px 30px;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      color: #7b2c3b;
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      background: #7b2c3b;
+      margin: 20px auto;
+    }
+
+    p {
+      color: #555;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    h2 {
+      color: #7b2c3b;
+      margin-top: 30px;
+      font-size: 22px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      margin-top: 15px;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .sim {
+      background: #7b2c3b;
+      color: white;
+    }
+
+    .sim:hover {
+      background: #5f1f2c;
+    }
+
+    .nao {
+      background: #eadfe2;
+      color: #7b2c3b;
+    }
+
+    .nao:hover {
+      background: #e0cfd4;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 13px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Sergio & Ketlen</h1>
+    <div class="divider"></div>
+
+    <p>
+      Com amor e alegria no coração,<br>
+      convidamos você para celebrar conosco<br>
+      o início da nossa nova história.
+    </p>
+
+    <p>
+      📅 <strong>07 de março de 2026</strong><br>
+      💍 Cerimônia de Casamento
+    </p>
+
+    <h2>Confirme sua presença</h2>
+
+    <form action="https://formsubmit.co/sergioeduardosp@gmail.com" method="POST">
+
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="Confirmação de Presença - Casamento">
+      <input type="hidden" name="_template" value="table">
+
+      <input type="text" name="Nome" placeholder="Seu nome" required>
+
+      <button type="submit" name="Resposta" value="Confirmou presença" class="sim">
+        💖 Confirmo minha presença
+      </button>
+
+      <button type="submit" name="Resposta" value="Não poderá comparecer" class="nao">
+        😢 Poxa, não irei conseguir ir
+      </button>
+
+    </form>
+
+    <div class="footer">
+      Com carinho,<br>
+      Sergio & Ketlen ❤️
+    </div>
+  </div>
+
+</body>
+</html>
